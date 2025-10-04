@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Python-generated files
 __pycache__/
 *.py[oc]
@@ -8,3 +9,12 @@ wheels/
 
 # Virtual environments
 .venv
+=======
+﻿__pycache__/
+*.py[cod]
+.env
+.venv/
+.ipynb_checkpoints/
+.vscode/
+.uv/
+>>>>>>> origin/main
